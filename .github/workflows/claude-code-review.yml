@@ -79,8 +79,8 @@ jobs:
           # Progress tracking runs the action in tag mode, with a tracking comment on the PR. The action rejects it
           # on "edited" events, so base-branch changes are reviewed without it. A sticky comment reuses one tracking
           # comment per PR, instead of adding one per run (including canceled runs, which leave theirs unfinished).
-          track_progress: ${{ github.event.action != 'edited' }}
-          use_sticky_comment: true
+          # track_progress: ${{ github.event.action != 'edited' }}
+          # use_sticky_comment: true
 
           plugin_marketplaces: https://github.com/anthropics/claude-plugins-official.git
           plugins: gopls-lsp@claude-plugins-official
